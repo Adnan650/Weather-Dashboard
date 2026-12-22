@@ -18,7 +18,6 @@ const windSpeed = document.getElementById("windSpeed") as HTMLHeadingElement;
 
 const message = document.getElementById("message") as HTMLParagraphElement;
 
-const condition = document.getElementById("condition") as HTMLParagraphElement;
 
 function displayWeather(data: Weather): void {
   cityName.textContent = data.city;
